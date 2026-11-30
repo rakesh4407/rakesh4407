@@ -1,76 +1,47 @@
-<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh G — Data Analyst, AI &amp; Data Science Student, Aspiring Data Scientist">
+<svg width="1200" height="248" viewBox="0 0 1200 248" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh G — Data Analyst, AI &amp; Data Science Student, Aspiring Data Scientist">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="55%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#0F172A"/>
-    </linearGradient>
-    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 65) rotate(135) scale(360 220)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 230) rotate(25) scale(340 180)">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accentLine" x1="64" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="60%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="chartLine" x1="760" y1="200" x2="1130" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.95"/>
-    </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.55"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262D" stroke-width="0.75"/>
     </pattern>
   </defs>
 
-  <!-- Base Dark Canvas -->
-  <rect width="1200" height="260" rx="14" fill="url(#bgGrad)"/>
-  <rect width="1200" height="260" rx="14" fill="url(#grid)"/>
-  <rect width="1200" height="260" rx="14" fill="url(#glowCyan)"/>
-  <rect width="1200" height="260" rx="14" fill="url(#glowIndigo)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="13.25" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- GitHub Dark Surface + Hairline Border -->
+  <rect width="1200" height="248" rx="12" fill="#0D1117"/>
+  <rect width="1200" height="248" rx="12" fill="url(#grid)" opacity="0.65"/>
+  <rect x="0.5" y="0.5" width="1199" height="247" rx="11.5" stroke="#30363D" stroke-width="1"/>
 
-  <!-- Subtle Analytics & Neural Graph Motif (Right Side) -->
-  <g opacity="0.9">
-    <path d="M770 198 L835 162 L895 174 L955 122 L1018 134 L1082 82 L1136 64" stroke="url(#chartLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M770 198 L835 162 L895 174 L955 122 L1018 134 L1082 82 L1136 64 L1136 218 L770 218 Z" fill="#38BDF8" fill-opacity="0.06"/>
+  <!-- Subtle Right-Side Analytics Sparkline (Single Accent #38BDF8) -->
+  <g>
+    <line x1="780" y1="196" x2="1136" y2="196" stroke="#21262D" stroke-width="1"/>
+    <line x1="780" y1="146" x2="1136" y2="146" stroke="#21262D" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="780" y1="96" x2="1136" y2="96" stroke="#21262D" stroke-width="1" stroke-dasharray="3 4"/>
 
-    <!-- Data Nodes -->
-    <circle cx="770" cy="198" r="4" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
-    <circle cx="835" cy="162" r="4" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
-    <circle cx="895" cy="174" r="4" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
-    <circle cx="955" cy="122" r="5" fill="#38BDF8" stroke="#0D1117" stroke-width="2"/>
-    <circle cx="1018" cy="134" r="4" fill="#0D1117" stroke="#818CF8" stroke-width="2"/>
-    <circle cx="1082" cy="82" r="5" fill="#818CF8" stroke="#0D1117" stroke-width="2"/>
-    <circle cx="1136" cy="64" r="4.5" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.5"/>
+    <path d="M780 186 L840 156 L900 166 L960 116 L1020 128 L1080 78 L1136 60" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M780 186 L840 156 L900 166 L960 116 L1020 128 L1080 78 L1136 60 L1136 196 L780 196 Z" fill="#38BDF8" fill-opacity="0.06"/>
 
-    <!-- Minimal Bar Indicators -->
-    <rect x="828" y="202" width="14" height="16" rx="2" fill="#1E293B"/>
-    <rect x="850" y="192" width="14" height="26" rx="2" fill="#1E293B"/>
-    <rect x="872" y="198" width="14" height="20" rx="2" fill="#1E293B"/>
-    <rect x="894" y="186" width="14" height="32" rx="2" fill="#38BDF8" fill-opacity="0.28"/>
-    <rect x="916" y="176" width="14" height="42" rx="2" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="780" cy="186" r="3.5" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="840" cy="156" r="3.5" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="900" cy="166" r="3.5" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="960" cy="116" r="4" fill="#38BDF8"/>
+    <circle cx="1020" cy="128" r="3.5" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="1080" cy="78" r="3.5" fill="#0D1117" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="1136" cy="60" r="4.5" fill="#38BDF8" stroke="#E6EDF3" stroke-width="1.5"/>
   </g>
 
-  <!-- Status Pill -->
-  <rect x="64" y="42" width="232" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="80" cy="55" r="4" fill="#38BDF8"/>
-  <text x="92" y="59" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4">AI &amp; DATA SCIENCE PORTFOLIO</text>
+  <!-- Eyebrow Tag -->
+  <rect x="64" y="42" width="218" height="24" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="78" cy="54" r="3.5" fill="#38BDF8"/>
+  <text x="90" y="58" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6">AI &amp; DATA SCIENCE PORTFOLIO</text>
 
-  <!-- Main Heading -->
-  <text x="64" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.6">Hi, I'm Rakesh G</text>
+  <!-- Display Heading -->
+  <text x="64" y="112" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Rakesh G</text>
 
-  <!-- Accent Divider -->
-  <rect x="64" y="130" width="460" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+  <!-- Single-Accent Rule -->
+  <rect x="64" y="128" width="56" height="3" rx="1.5" fill="#38BDF8"/>
 
-  <!-- Subtitle -->
-  <text x="64" y="162" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Data Analyst  |  AI &amp; Data Science Student  |  Aspiring Data Scientist</text>
+  <!-- Role Line -->
+  <text x="64" y="160" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Data Analyst  •  AI &amp; Data Science Student  •  Aspiring Data Scientist</text>
 
-  <!-- Credentials Line -->
-  <text x="64" y="194" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">BCA (AI &amp; DS) @ K.R. Mangalam University (9.22 CGPA)  •  Data Science Intern @ The SSL Lock</text>
+  <!-- Credentials -->
+  <text x="64" y="190" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">BCA (AI &amp; DS), K.R. Mangalam University (9.22 CGPA)  ·  Data Science Intern, The SSL Lock</text>
 </svg>
